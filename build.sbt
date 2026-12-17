@@ -41,7 +41,7 @@ lazy val plugin = project
         case _      => "2.1.0"
       }
     },
-    libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test,
+    libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test,
     addSbtPlugin("com.github.sbt" % "sbt-dynver" % "5.2.0"),
     addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.4.0")
   )
